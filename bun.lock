@@ -7,7 +7,7 @@
       "devDependencies": {
         "@eslint/js": "^9",
         "@sudobility/types": "^1.11.3",
-        "@sudobility/whisperly_client": "^1.0.78",
+        "@sudobility/whisperly_client": "^1.0.79",
         "@sudobility/whisperly_types": "^1.0.51",
         "@tanstack/react-query": "~5.104.5",
         "@testing-library/dom": "~10.4.2",
@@ -286,7 +286,7 @@
 
     "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
-    "@sudobility/whisperly_client": ["@sudobility/whisperly_client@1.0.78", "https://npm.pkg.github.com/download/@sudobility/whisperly_client/1.0.78/bc785fe1e35ebef8f2174d45b09047acf8c4faa3", { "peerDependencies": { "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-rdrqqtqHeFASFsRTE8fB+n+eitwDvqNPLFbW6cmVAr461yBAZdqtv51UdRtDe4Cf749oDNSIbQ4XfJSmjEZWNw=="],
+    "@sudobility/whisperly_client": ["@sudobility/whisperly_client@1.0.79", "https://npm.pkg.github.com/download/@sudobility/whisperly_client/1.0.79/6065280e3dbb64b062fa4cc3670b8c5c7d023246", { "peerDependencies": { "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-GTN26eBWOaDUbiWu+S4p4/4FltBxd8PNBxnehYDFbFE8NM2t9+UIt6fBrKOO5vIIUfYhDDjUSPJg7kiB3FaR+g=="],
 
     "@sudobility/whisperly_types": ["@sudobility/whisperly_types@1.0.51", "https://npm.pkg.github.com/download/@sudobility/whisperly_types/1.0.51/3ffd42e1dae361972b1ad74168f02f0780c98fb7", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-M1LD0kGObTyW0NlgpAb4If7dGchZf+olHzECrtJyIlWx4z0POso6jMdMa+vYeQ6zqJ39Y6LUEgarKW3BEH4UFA=="],
 
